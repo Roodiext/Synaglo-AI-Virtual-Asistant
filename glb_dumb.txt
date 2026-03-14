@@ -1,0 +1,77 @@
+{
+  "bones": [
+    "HeadTop_End",
+    "Head",
+    "Wolf3D_Head",
+    "Wolf3D_Teeth"
+  ],
+  "meshes": [
+    {
+      "name": "EyeLeft",
+      "tp": 2,
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "EyeRight",
+      "tp": 2,
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Head",
+      "tp": 2,
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Teeth",
+      "tp": 2,
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Hair",
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Body",
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Outfit_Bottom",
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Outfit_Footwear",
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    },
+    {
+      "name": "Wolf3D_Outfit_Top",
+      "trg": [
+        "mouthOpen",
+        "mouthSmile"
+      ]
+    }
+  ]
+}
